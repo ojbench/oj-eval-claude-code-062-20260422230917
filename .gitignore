@@ -1,0 +1,15 @@
+CMakeFiles/
+CMakeCache.txt
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.bin
+*.log
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
